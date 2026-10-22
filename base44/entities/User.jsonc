@@ -44,7 +44,14 @@
     },
     "organization_id": {
       "type": "string",
-      "description": "The organization this user belongs to."
+      "description": "Authorization-sensitive organization assignment. Set only by app editors or an authorized server-side membership assignment.",
+      "rls": {
+        "update": {
+          "user_condition": {
+            "collaborator_role": "editor"
+          }
+        }
+      }
     },
     "assigned_assessment_track": {
       "type": "string",

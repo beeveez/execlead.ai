@@ -239,7 +239,7 @@ export async function governedGenerate(svc, base44, user, opts = {}) {
   const requestedAt = new Date().toISOString();
   const correlationId = (typeof opts.correlation_id === 'string' && opts.correlation_id)
     ? opts.correlation_id
-    : `gen:${user.id}:${crypto.randomUUID()}`;
+    : `gen:${user?.id || 'anonymous'}:${crypto.randomUUID()}`;
 
   if (!user?.id) {
     return { ok: false, error_code: 'UNAUTHENTICATED', error: 'Authenticated caller required.', correlation_id: correlationId, requested_at: requestedAt };
@@ -269,7 +269,7 @@ export async function governedGenerate(svc, base44, user, opts = {}) {
   }
 
   // ── Deduplication (same prompt+model within TTL → cached response, zero credits) ──
-  const cached = getCachedResponse(prompt, routing.primaryModel);
+  const cached = await getCachedResponse(prompt, routing.primaryModel, user, opts.response_json_schema);
   if (cached !== null) {
     return {
       ok: true, data: cached, cached: true, correlation_id: correlationId,
@@ -378,7 +378,7 @@ export async function governedGenerate(svc, base44, user, opts = {}) {
   }
 
   // ── Success → dedup cache + immutable UsageLog ──
-  cacheResponse(prompt, actualModel, res);
+  await cacheResponse(prompt, actualModel, res, user, opts.response_json_schema);
   const responseLength = typeof res === 'string' ? res.length : JSON.stringify(res || {}).length;
   const outputTokens = Math.ceil(responseLength / 4);
   const tokensEstimate = inputTokens + outputTokens;

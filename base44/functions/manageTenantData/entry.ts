@@ -11,7 +11,7 @@ const CONFIG = {
   OrgMembership: { orgField: 'organization_id', kind: 'organization' },
   Department: { orgField: 'organization_id', kind: 'organization', roles: MANAGER_ROLES },
   Team: { orgField: 'organization_id', kind: 'organization', roles: MANAGER_ROLES },
-  IdentityProvider: { orgField: 'organization_id', kind: 'organization' },
+  IdentityProvider: { orgField: 'organization_id', kind: 'organization', readRoles: ADMIN_ROLES },
   IdentitySyncEvent: { orgField: 'organization_id', kind: 'organization', createOnly: true },
   SuccessionPlan: { orgField: 'organization_id', kind: 'organization' },
   CPQQuote: { orgField: 'organization_id', kind: 'organization', memberCreate: true, owner: 'created_by_id' },
@@ -20,9 +20,9 @@ const CONFIG = {
   Vendor: { orgField: 'organization_id', kind: 'organization' },
   BetaFeedback: { orgField: 'organization_id', kind: 'hybrid', owner: 'user_id' },
   ExecutiveOutcome: { orgField: 'organization_id', kind: 'hybrid', owner: 'user_id' },
-  IdentityVerification: { orgField: 'organization_id', kind: 'hybrid', owner: 'user_id' },
-  Subscription: { orgField: 'organization_id', kind: 'hybrid', owner: 'created_by_id' },
-  UserProfile: { orgField: 'organization_id', kind: 'hybrid', owner: 'created_by_id' },
+  IdentityVerification: { orgField: 'organization_id', kind: 'hybrid', owner: 'user_id', privateReads: true },
+  Subscription: { orgField: 'organization_id', kind: 'hybrid', owner: 'created_by_id', privateReads: true },
+  UserProfile: { orgField: 'organization_id', kind: 'hybrid', owner: 'created_by_id', privateReads: true },
 };
 
 // CRITICAL SECURITY — strict server-side allowlist for OWNER-initiated updates.
@@ -165,9 +165,10 @@ export default async function(req) {
     if (operation === 'list' || operation === 'filter') {
       const query = cleanQuery(args.query);
       const requestedOrg = entity === 'Organization' ? query.id : query[config.orgField];
-      const readRoles = config.kind === 'hybrid' ? ADMIN_ROLES : MEMBER_ROLES;
-      let access = requestedOrg ? await authorizeOrg(base44, user, requestedOrg, readRoles) : await defaultOrgAccess(base44, user, readRoles);
-      let ownerOnly = false;
+      const readRoles = config.readRoles || (config.kind === 'hybrid' ? ADMIN_ROLES : MEMBER_ROLES);
+      const privateRead = config.privateReads && !isPlatformAdmin(user);
+      const access = privateRead ? null : requestedOrg ? await authorizeOrg(base44, user, requestedOrg, readRoles) : await defaultOrgAccess(base44, user, readRoles);
+      let ownerOnly = Boolean(privateRead);
       if (!access && config.owner) ownerOnly = true;
       if (!access && !ownerOnly && !isPlatformAdmin(user)) return Response.json({ error: 'Forbidden' }, { status: 403 });
       const scoped = scopeQuery(entity, query, config, access?.orgId, user, ownerOnly);
@@ -179,7 +180,8 @@ export default async function(req) {
       const record = await api.get(args.id);
       if (!record) return Response.json({ error: 'Record not found.' }, { status: 404 });
       const orgId = await deriveRecordOrg(base44, entity, record, config);
-      const access = orgId ? await authorizeOrg(base44, user, orgId) : null;
+      const readRoles = config.readRoles || (config.kind === 'hybrid' ? ADMIN_ROLES : MEMBER_ROLES);
+      const access = orgId && !config.privateReads ? await authorizeOrg(base44, user, orgId, readRoles) : null;
       if (!isPlatformAdmin(user) && !owns(record, config, user) && !access) return Response.json({ error: 'Forbidden' }, { status: 403 });
       return Response.json({ result: record });
     }

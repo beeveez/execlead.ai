@@ -359,7 +359,7 @@ import FeatureGate from '@/components/FeatureGate';
 const PUBLIC_AUTH_PATHS = ['/login', '/register', '/forgot-password', '/reset-password'];
 
 const AuthenticatedApp = () => {
-  const { isLoadingAuth, isLoadingPublicSettings, authError, navigateToLogin } = useAuth();
+  const { isLoadingAuth, isLoadingPublicSettings, authError } = useAuth();
   const location = useLocation();
   const isPublicAuthPath = PUBLIC_AUTH_PATHS.includes(location.pathname);
 
@@ -378,8 +378,7 @@ const AuthenticatedApp = () => {
     if (authError.type === 'user_not_registered') {
       return <UserNotRegisteredError />;
     } else if (authError.type === 'auth_required') {
-      navigateToLogin();
-      return null;
+      return <Navigate to="/login" replace />;
     }
   }
 

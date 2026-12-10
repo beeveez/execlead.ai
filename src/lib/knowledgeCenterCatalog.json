@@ -1,0 +1,1817 @@
+{
+  "ARTICLES": [
+    {
+      "slug": "what-is-execlead",
+      "title": "What is EXECLEAD.AI?",
+      "category": "General",
+      "subgroup": "Overview",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive",
+        "Investor",
+        "Media"
+      ],
+      "difficulty": "beginner",
+      "question": "What is EXECLEAD.AI?",
+      "short_answer": "EXECLEAD.AI is an AI-powered Executive Leadership Operating System™ that helps ambitious professionals assess, develop, practice, and demonstrate the capabilities required for executive leadership.",
+      "detailed_answer": "EXECLEAD.AI connects Executive Readiness™ assessment, AI coaching, realistic leadership simulations, evidence, identity, and continuous development into one leadership journey. General AI assistants answer individual questions; EXECLEAD.AI provides a structured system designed around long-term leadership growth.",
+      "scenario": "A technology manager takes the Executive Readiness Assessment™, receives a personalized readiness score and gap analysis, then practices executive decisions in simulations while an AI coach personalizes development each week.",
+      "what_it_does": "Continuously develops executive leaders and measures Executive Readiness™.",
+      "what_it_does_not": "Does not replace human mentors, nor guarantee a specific promotion or job offer.",
+      "best_practice": "Begin with the Executive Readiness Assessment™ — it personalizes the entire platform to your leadership journey.",
+      "related_features": [
+        "Executive Readiness™",
+        "Executive Coach™",
+        "Executive Identity™"
+      ],
+      "related_articles": [
+        "why-execlead-vs-chatgpt",
+        "what-is-executive-readiness",
+        "who-is-execlead-for"
+      ],
+      "tags": [
+        "overview",
+        "platform",
+        "leadership"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "why-execlead-vs-chatgpt",
+      "title": "Why should I use EXECLEAD.AI instead of ChatGPT?",
+      "category": "General",
+      "subgroup": "Overview",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive"
+      ],
+      "difficulty": "beginner",
+      "question": "Why should I use EXECLEAD.AI instead of ChatGPT?",
+      "short_answer": "ChatGPT is a general-purpose AI assistant. EXECLEAD.AI is a purpose-built Executive Leadership Operating System™ designed specifically for leadership development.",
+      "detailed_answer": "General AI assistants are useful for individual questions. EXECLEAD.AI is structured around a connected leadership journey: Executive Readiness™ assessment, context-aware coaching, realistic practice, evidence capture, and continuous development over time.",
+      "scenario": "Ask ChatGPT \"how do I become a CTO?\" and you get generic advice. Ask EXECLEAD.AI and you receive a readiness assessment, a personalized roadmap, and simulations of the exact decisions a CTO faces.",
+      "what_it_does": "Provides executive-specific, evidence-based, personalized leadership development.",
+      "what_it_does_not": "Does not attempt to be a general-purpose chatbot for any topic.",
+      "best_practice": "Use EXECLEAD.AI for leadership development; use general AI for unrelated tasks.",
+      "related_features": [
+        "Executive Readiness™",
+        "Executive Coach™",
+        "Decision Lab™"
+      ],
+      "related_articles": [
+        "what-is-execlead",
+        "what-is-executive-readiness",
+        "how-does-decision-lab-work"
+      ],
+      "tags": [
+        "comparison",
+        "chatgpt",
+        "ai"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "who-is-execlead-for",
+      "title": "Who is EXECLEAD.AI for?",
+      "category": "General",
+      "subgroup": "Overview",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive",
+        "Enterprise",
+        "HR"
+      ],
+      "difficulty": "beginner",
+      "question": "Who is EXECLEAD.AI for?",
+      "short_answer": "EXECLEAD.AI is for ambitious professionals at every stage of the leadership journey — from early-career explorers to senior executives, founders, HR leaders, and enterprise organizations.",
+      "detailed_answer": "The platform adapts to your level and goals. Today it is optimized for Technology Leadership and Digital Transformation professionals, while expanding toward executive leadership across every industry and function.",
+      "scenario": "An IT manager preparing for a Director role, a VP aiming for CIO, and an HR leader building a succession pipeline can all use the same platform, each with a personalized journey.",
+      "what_it_does": "Personalizes the journey for individuals, teams, and enterprises.",
+      "what_it_does_not": "Does not assume a single starting point — journeys are individual.",
+      "best_practice": "Set your target executive role so every recommendation adapts to you.",
+      "related_features": [
+        "Executive Readiness™",
+        "Executive Journey™"
+      ],
+      "related_articles": [
+        "what-is-execlead",
+        "what-is-executive-readiness"
+      ],
+      "tags": [
+        "audience",
+        "use-case"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "execlead-mission",
+      "title": "What is the mission of EXECLEAD.AI?",
+      "category": "Mission",
+      "subgroup": "Overview",
+      "audience": [
+        "General User",
+        "Investor",
+        "Media"
+      ],
+      "difficulty": "beginner",
+      "question": "What is the mission of EXECLEAD.AI?",
+      "short_answer": "Leadership is a lifelong journey — not a single promotion. EXECLEAD.AI provides one intelligent AI platform that grows with professionals from their earliest career aspirations to executive leadership and beyond.",
+      "detailed_answer": "The mission is to help ambitious professionals become executive-ready leaders through continuous, evidence-based leadership development — measuring, developing, and demonstrating executive readiness over time.",
+      "scenario": "A member joins as a team lead and, over years, progresses to Director, VP, and C-level — their Executive Identity™ and evidence growing continuously on one platform.",
+      "what_it_does": "Supports the entire lifelong leadership journey on one platform.",
+      "what_it_does_not": "Does not treat leadership as a one-time training event.",
+      "best_practice": "Commit to the journey — consistency compounds.",
+      "related_features": [
+        "Executive Journey™",
+        "Executive Readiness™"
+      ],
+      "related_articles": [
+        "what-is-execlead",
+        "execlead-vision"
+      ],
+      "tags": [
+        "mission",
+        "philosophy"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "execlead-vision",
+      "title": "What is the vision of EXECLEAD.AI?",
+      "category": "Vision",
+      "subgroup": "Overview",
+      "audience": [
+        "General User",
+        "Investor",
+        "Media"
+      ],
+      "difficulty": "beginner",
+      "question": "What is the vision of EXECLEAD.AI?",
+      "short_answer": "To establish the AI Executive Leadership Operating System category and become one of the world's most trusted platforms for executive leadership development.",
+      "detailed_answer": "EXECLEAD.AI aims to redefine executive leadership development — moving from periodic training to continuous, measurable, evidence-based readiness across every industry.",
+      "scenario": "A future where every organization uses Executive Readiness™ to develop and promote leaders with confidence, and every professional carries a verified Executive Identity™.",
+      "what_it_does": "Defines a new category: the Executive Leadership Operating System™.",
+      "what_it_does_not": "Does not aim to be just another course or coaching marketplace.",
+      "best_practice": "Measure what matters — readiness, evidence, and outcomes.",
+      "related_features": [
+        "Executive Readiness™",
+        "Executive Identity™"
+      ],
+      "related_articles": [
+        "execlead-mission",
+        "what-is-execlead"
+      ],
+      "tags": [
+        "vision",
+        "category"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-is-executive-readiness",
+      "title": "What is Executive Readiness™?",
+      "category": "Executive Readiness™",
+      "subgroup": "Assessments",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive",
+        "HR"
+      ],
+      "difficulty": "intermediate",
+      "question": "What is Executive Readiness™?",
+      "short_answer": "Executive Readiness™ is an evidence-based measure of how prepared you are for executive leadership — scored 0–100 across 12 leadership dimensions.",
+      "detailed_answer": "The Executive Readiness Assessment™ combines 16 universal leadership questions with 4 adaptive, role-specific questions. It produces an overall score, a classification (emerging leader → executive ready), a gap analysis, a promotion forecast, and a personalized 90-day roadmap.",
+      "scenario": "A manager scores 68, learns their strongest dimension is Strategic Thinking and their gap is Executive Communication, and receives a roadmap prioritizing stakeholder influence.",
+      "what_it_does": "Measures readiness continuously with evidence, not a one-time personality test.",
+      "what_it_does_not": "Does not predict a guaranteed promotion date or replace human judgment.",
+      "best_practice": "Re-take the assessment periodically to track measurable growth.",
+      "related_features": [
+        "Executive Readiness Assessment™",
+        "Leadership Gap Analysis™"
+      ],
+      "related_articles": [
+        "how-readiness-calculated",
+        "how-often-score-updated",
+        "what-evidence-improves-readiness"
+      ],
+      "tags": [
+        "readiness",
+        "score",
+        "assessment"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "how-readiness-calculated",
+      "title": "How is Executive Readiness™ calculated?",
+      "category": "Executive Readiness™",
+      "subgroup": "Assessments",
+      "audience": [
+        "General User",
+        "Developer",
+        "HR"
+      ],
+      "difficulty": "advanced",
+      "question": "How is Executive Readiness™ calculated?",
+      "short_answer": "Executive Readiness™ is a weighted score across 12 leadership dimensions, combining a Universal Leadership Score™ (80%) with Role-Specific Readiness™ (20%).",
+      "detailed_answer": "Each question is scored 0–4 against an evidence-based rubric. Category scores are normalized to 0–100, then combined into the overall Executive Readiness Score™. The result includes a confidence rating based on evidence coverage.",
+      "scenario": "A leader answers scenario questions about delegation, prioritization, and stakeholder influence; each answer is scored and aggregated into dimension and overall readiness.",
+      "what_it_does": "Uses an evidence-based, transparent scoring rubric.",
+      "what_it_does_not": "Does not use opaque personality profiling or astrology-style labels.",
+      "best_practice": "Answer honestly — the score is for your growth, not a grade.",
+      "related_features": [
+        "Executive Readiness Assessment™",
+        "Leadership Gap Analysis™"
+      ],
+      "related_articles": [
+        "what-is-executive-readiness",
+        "how-often-score-updated",
+        "can-enterprises-customize-readiness"
+      ],
+      "tags": [
+        "scoring",
+        "rubric",
+        "methodology"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "how-often-score-updated",
+      "title": "How often is my readiness score updated?",
+      "category": "Executive Readiness™",
+      "subgroup": "Assessments",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive"
+      ],
+      "difficulty": "intermediate",
+      "question": "How often is my readiness score updated?",
+      "short_answer": "Your score updates each time you complete the Executive Readiness Assessment™, and your underlying readiness evidence evolves continuously through coaching, simulations, and outcomes.",
+      "detailed_answer": "The assessment snapshot is point-in-time, but your Executive Identity™ and evidence base grow between assessments — so your true readiness trajectory is visible over time.",
+      "scenario": "A member takes the assessment in March (72) and again in September (79); the trend line shows measurable growth in Executive Communication.",
+      "what_it_does": "Tracks readiness as a trend, not a single number.",
+      "what_it_does_not": "Does not auto-inflate your score without new evidence.",
+      "best_practice": "Re-assess every 3–6 months to see real progress.",
+      "related_features": [
+        "Executive Readiness Assessment™",
+        "Executive Identity™"
+      ],
+      "related_articles": [
+        "what-is-executive-readiness",
+        "what-evidence-improves-readiness"
+      ],
+      "tags": [
+        "trend",
+        "update",
+        "evidence"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-evidence-improves-readiness",
+      "title": "What evidence improves my readiness?",
+      "category": "Executive Readiness™",
+      "subgroup": "Assessments",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive"
+      ],
+      "difficulty": "intermediate",
+      "question": "What evidence improves my readiness?",
+      "short_answer": "Verified leadership evidence — assessment results, simulation outcomes, coaching reflections, achievements, and reported executive outcomes — strengthens your Executive Readiness™ over time.",
+      "detailed_answer": "EXECLEAD.AI's Evidence Engine™ links activities to competencies, so completed simulations, journaling, and real-world outcomes all contribute to your readiness trajectory and Executive Identity™.",
+      "scenario": "Completing a crisis simulation and reflecting on the decision adds evidence to your Decision Quality and Stakeholder Management dimensions.",
+      "what_it_does": "Connects real activities to measurable leadership evidence.",
+      "what_it_does_not": "Does not accept unverifiable self-claims as evidence by default.",
+      "best_practice": "Log achievements and outcomes regularly — evidence compounds.",
+      "related_features": [
+        "Evidence Engine™",
+        "Executive Identity™"
+      ],
+      "related_articles": [
+        "how-readiness-calculated",
+        "how-often-score-updated",
+        "what-is-executive-identity"
+      ],
+      "tags": [
+        "evidence",
+        "growth"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "can-enterprises-customize-readiness",
+      "title": "Can enterprises customize assessments?",
+      "category": "Enterprise",
+      "subgroup": "Enterprise",
+      "audience": [
+        "Enterprise",
+        "HR",
+        "Talent Management",
+        "Administrator"
+      ],
+      "difficulty": "advanced",
+      "question": "Can enterprises customize assessments?",
+      "short_answer": "Yes. Enterprises can configure assessment tracks, target roles, and campaigns through enterprise configuration, and assign assessments via SSO, SCIM, department, or HR campaign.",
+      "detailed_answer": "Organizations enable or disable assessment types (Leadership DNA™, Promotion Readiness™, Succession Planning™, etc.) and route employees into the right workflow automatically — employees never select assessments manually.",
+      "scenario": "A CHRO launches a \"Q3 Leadership Review\" campaign; 200 managers are auto-assigned the Promotion Readiness™ assessment via SCIM groups.",
+      "what_it_does": "Supports enterprise assignment, configuration, and talent intelligence sync.",
+      "what_it_does_not": "Does not expose one employee's assessment data to peers or managers without governance.",
+      "best_practice": "Align assessment campaigns with your talent review calendar.",
+      "related_features": [
+        "Enterprise Executive Assessment Center™",
+        "HR Dashboard"
+      ],
+      "related_articles": [
+        "how-readiness-calculated",
+        "enterprise-talent-intelligence",
+        "succession-planning-works"
+      ],
+      "tags": [
+        "enterprise",
+        "configuration",
+        "assignment"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-is-executive-coach",
+      "title": "How does EXEC™ work?",
+      "category": "Executive Coach™",
+      "subgroup": "AI",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive"
+      ],
+      "difficulty": "beginner",
+      "question": "How does EXEC™ work?",
+      "short_answer": "EXEC™ is the AI Executive Concierge of EXECLEAD.AI — a personalized, context-aware leadership coaching experience within the platform.",
+      "detailed_answer": "EXEC™ uses authorized leadership context — such as your readiness results, leadership track, target role, and evidence — to provide guidance that adapts to your goals and activity across EXECLEAD.AI.",
+      "scenario": "After scoring low on Executive Communication, EXEC™ proactively suggests a stakeholder-influence exercise tailored to your target role.",
+      "what_it_does": "Provides continuous, personalized, context-aware executive coaching.",
+      "what_it_does_not": "Does not replace licensed therapeutic or clinical coaching.",
+      "best_practice": "Be specific in your asks — context improves coaching quality.",
+      "related_features": [
+        "EXEC™ AI Executive Coach™",
+        "Executive Readiness™"
+      ],
+      "related_articles": [
+        "can-ai-replace-coaching",
+        "how-does-decision-lab-work",
+        "what-is-executive-readiness"
+      ],
+      "tags": [
+        "coach",
+        "ai",
+        "persona"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "can-ai-replace-coaching",
+      "title": "Can AI replace executive coaching?",
+      "category": "Executive Coach™",
+      "subgroup": "AI",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive",
+        "HR"
+      ],
+      "difficulty": "intermediate",
+      "question": "Can AI replace executive coaching?",
+      "short_answer": "No — AI augments coaching, it does not replace human executive coaches. EXECLEAD.AI provides continuous, on-demand coaching that complements human mentorship.",
+      "detailed_answer": "Human coaches bring relational wisdom, accountability, and context AI cannot replicate. EXEC™ provides always-on practice, simulations, and personalized guidance between human sessions — and can prepare you to get more from a human coach.",
+      "scenario": "A member uses EXEC™ weekly for practice and meets a human coach monthly for deeper strategic conversations.",
+      "what_it_does": "Augments and scales executive coaching continuously.",
+      "what_it_does_not": "Does not claim to fully replace experienced human coaches.",
+      "best_practice": "Combine AI practice with human mentorship for the best results.",
+      "related_features": [
+        "Executive Coach™",
+        "Executive Simulations™"
+      ],
+      "related_articles": [
+        "what-is-executive-coach",
+        "why-execlead-vs-chatgpt"
+      ],
+      "tags": [
+        "ai",
+        "coaching",
+        "philosophy"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "how-does-decision-lab-work",
+      "title": "How does the Decision Lab™ work?",
+      "category": "Decision Lab™",
+      "subgroup": "AI",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive"
+      ],
+      "difficulty": "intermediate",
+      "question": "How does the Decision Lab™ work?",
+      "short_answer": "The Decision Lab™ presents realistic executive decision scenarios, evaluates your chosen strategy across leadership dimensions, and reveals your Decision DNA™ — your recurring decision patterns.",
+      "detailed_answer": "You read a scenario, choose a strategy, and explain your rationale. AI scores dimensions like Strategic Thinking, Decision Quality, and Stakeholder Management, then compares your choice to expert strategy and surfaces blind spots.",
+      "scenario": "A ransomware scenario: you balance CEO urgency, legal caution, and financial impact — and learn your default bias toward speed over stakeholder alignment.",
+      "what_it_does": "Builds measurable, repeatable decision intelligence.",
+      "what_it_does_not": "Does not score opinions as right/wrong — it evaluates executive quality.",
+      "best_practice": "Review your blind spots after each scenario — patterns reveal growth areas.",
+      "related_features": [
+        "Decision Lab™",
+        "Decision DNA™",
+        "Executive Simulations™"
+      ],
+      "related_articles": [
+        "what-is-leadership-dna",
+        "what-is-executive-simulator",
+        "how-readiness-calculated"
+      ],
+      "tags": [
+        "decision",
+        "simulation",
+        "dna"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-is-executive-simulator",
+      "title": "What is the Executive Simulator™?",
+      "category": "Executive Simulator™",
+      "subgroup": "AI",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive"
+      ],
+      "difficulty": "beginner",
+      "question": "What is the Executive Simulator™?",
+      "short_answer": "The Executive Simulator™ lets you practice high-stakes executive decisions — interviews, quarterly business reviews, crises, and negotiations — with realistic AI-driven scenarios.",
+      "detailed_answer": "With 15+ scenarios across leadership categories, the simulator evaluates strategic thinking, communication, stakeholder management, and decision quality, then gives feedback and alternative strategies.",
+      "scenario": "Practice a board-level budget defense before the real meeting and receive feedback on your framing and ROI narrative.",
+      "what_it_does": "Provides safe, repeatable practice of real executive situations.",
+      "what_it_does_not": "Does not simulate your specific real-world stakeholders by name.",
+      "best_practice": "Rehearse the scenarios that intimidate you most.",
+      "related_features": [
+        "Executive Simulations™",
+        "Decision Lab™",
+        "Launch Defense™"
+      ],
+      "related_articles": [
+        "how-does-decision-lab-work",
+        "what-is-launch-defense"
+      ],
+      "tags": [
+        "simulation",
+        "practice"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-is-launch-defense",
+      "title": "What is the Launch Defense Center™?",
+      "category": "Launch Defense™",
+      "subgroup": "AI",
+      "audience": [
+        "Founder",
+        "Executive",
+        "Media",
+        "Investor"
+      ],
+      "difficulty": "intermediate",
+      "question": "What is the Launch Defense Center™?",
+      "short_answer": "The Launch Defense Center™ prepares founders and executives to answer the hardest questions from investors, enterprise buyers, journalists, and analysts.",
+      "detailed_answer": "It combines a curated question bank, interviewer personas, an AI interview simulator, answer library, and performance analytics so you can rehearse and refine your narrative before going public.",
+      "scenario": "A founder practices a seed-funding interview against an AI investor persona and improves their differentiation answer.",
+      "what_it_does": "Builds confidence and clarity for high-stakes external conversations.",
+      "what_it_does_not": "Does not script false claims — it strengthens truthful narratives.",
+      "best_practice": "Practice the questions you hope nobody asks.",
+      "related_features": [
+        "Launch Defense Center™",
+        "Executive Simulations™"
+      ],
+      "related_articles": [
+        "what-is-executive-simulator",
+        "how-does-decision-lab-work"
+      ],
+      "tags": [
+        "launch",
+        "investor",
+        "media"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-is-executive-identity",
+      "title": "What is Executive Identity™?",
+      "category": "Executive Identity™",
+      "subgroup": "Features",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive",
+        "Recruiter"
+      ],
+      "difficulty": "intermediate",
+      "question": "What is Executive Identity™?",
+      "short_answer": "Executive Identity™ is your verified, evidence-backed executive profile — a living record of your leadership narrative, competencies, and proof.",
+      "detailed_answer": "It synthesizes your assessment results, simulation outcomes, achievements, and outcomes into a professional headline, executive summary, leadership narrative, and verified competencies — with a verification status and confidence score.",
+      "scenario": "A member's Executive Identity™ shows \"Strategic Technology Leader\" with verified competencies in Digital Transformation and Executive Communication.",
+      "what_it_does": "Builds a portable, verified executive identity that grows with you.",
+      "what_it_does_not": "Does not fabricate credentials or claim external verification it cannot prove.",
+      "best_practice": "Keep your evidence current — identity strength depends on it.",
+      "related_features": [
+        "Executive Identity™",
+        "Executive Portfolio™",
+        "Evidence Engine™"
+      ],
+      "related_articles": [
+        "what-evidence-improves-readiness",
+        "what-is-executive-portfolio"
+      ],
+      "tags": [
+        "identity",
+        "profile"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-is-executive-portfolio",
+      "title": "What is the Executive Portfolio™?",
+      "category": "Executive Portfolio™",
+      "subgroup": "Features",
+      "audience": [
+        "General User",
+        "Executive",
+        "Recruiter"
+      ],
+      "difficulty": "beginner",
+      "question": "What is the Executive Portfolio™?",
+      "short_answer": "The Executive Portfolio™ is a shareable, evidence-backed showcase of your executive journey, achievements, readiness, and identity.",
+      "detailed_answer": "It assembles your readiness scores, leadership DNA, simulation history, credentials, and executive story into a public or private portfolio you can share with recruiters, boards, or networks.",
+      "scenario": "A member shares their portfolio link with a recruiter, who sees verified readiness and leadership evidence.",
+      "what_it_does": "Turns leadership growth into a credible, shareable asset.",
+      "what_it_does_not": "Does not expose private data you have not chosen to share.",
+      "best_practice": "Choose visibility deliberately — private, anonymous, or named.",
+      "related_features": [
+        "Executive Portfolio™",
+        "Executive Identity™",
+        "Executive Success Stories™"
+      ],
+      "related_articles": [
+        "what-is-executive-identity",
+        "what-is-leadership-dna"
+      ],
+      "tags": [
+        "portfolio",
+        "share"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-is-leadership-dna",
+      "title": "What is Leadership DNA™?",
+      "category": "Leadership DNA™",
+      "subgroup": "Features",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive"
+      ],
+      "difficulty": "intermediate",
+      "question": "What is Leadership DNA™?",
+      "short_answer": "Leadership DNA™ reveals your recurring decision-making archetypes and patterns based on your simulation and decision-lab history.",
+      "detailed_answer": "As you complete decisions, EXECLEAD.AI identifies your dominant archetypes, favorite strategies, recurring strengths and blind spots, and decision diversity — turning behavior into insight.",
+      "scenario": "Your DNA shows a \"Pragmatic Operator\" archetype with a strength in fast execution and a blind spot in stakeholder alignment.",
+      "what_it_does": "Translates repeated behavior into self-awareness.",
+      "what_it_does_not": "Does not pigeonhole you — DNA evolves as you grow.",
+      "best_practice": "Use DNA insights to deliberately stretch beyond your defaults.",
+      "related_features": [
+        "Leadership DNA™",
+        "Decision Lab™",
+        "Decision DNA™"
+      ],
+      "related_articles": [
+        "how-does-decision-lab-work",
+        "what-is-executive-identity"
+      ],
+      "tags": [
+        "dna",
+        "archetype",
+        "patterns"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-is-executive-journey",
+      "title": "What is the Executive Journey™?",
+      "category": "Executive Journey™",
+      "subgroup": "Features",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive"
+      ],
+      "difficulty": "beginner",
+      "question": "What is the Executive Journey™?",
+      "short_answer": "The Executive Journey™ is the continuous timeline of your leadership growth — assessments, simulations, coaching, achievements, and milestones in one view.",
+      "detailed_answer": "It visualizes your readiness trend, XP and badges, milestones, and weekly digest so you can see how far you've come and what's next.",
+      "scenario": "A member's journey shows readiness rising from 62 to 78 over nine months, with badges for consistent practice.",
+      "what_it_does": "Makes lifelong leadership growth visible and motivating.",
+      "what_it_does_not": "Does not reduce your journey to a single score.",
+      "best_practice": "Review your journey weekly to stay accountable.",
+      "related_features": [
+        "Executive Journey™",
+        "Executive Readiness™"
+      ],
+      "related_articles": [
+        "what-is-executive-readiness",
+        "how-often-score-updated"
+      ],
+      "tags": [
+        "journey",
+        "timeline"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-is-company-intelligence",
+      "title": "What is Company Intelligence™?",
+      "category": "Company Intelligence™",
+      "subgroup": "Features",
+      "audience": [
+        "General User",
+        "Executive",
+        "Recruiter"
+      ],
+      "difficulty": "beginner",
+      "question": "What is Company Intelligence™?",
+      "short_answer": "Company Intelligence™ provides curated executive intelligence on 126+ global organizations — leadership expectations, interview style, strategy, and culture.",
+      "detailed_answer": "It helps you understand how executives lead and succeed at target companies, with leadership principles, interview questions, and transformation initiatives.",
+      "scenario": "Before interviewing at a target company, a member studies its leadership principles and rehearses matching scenarios.",
+      "what_it_does": "Connects your development to real organizations and roles.",
+      "what_it_does_not": "Does not provide confidential or non-public company data.",
+      "best_practice": "Study target companies before interviews and networking.",
+      "related_features": [
+        "Company Intelligence™",
+        "Executive Simulations™"
+      ],
+      "related_articles": [
+        "who-is-execlead-for",
+        "what-is-executive-portfolio"
+      ],
+      "tags": [
+        "companies",
+        "intelligence"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "enterprise-talent-intelligence",
+      "title": "What is Enterprise Talent Intelligence™?",
+      "category": "Enterprise",
+      "subgroup": "Enterprise",
+      "audience": [
+        "Enterprise",
+        "HR",
+        "Talent Management",
+        "Administrator"
+      ],
+      "difficulty": "advanced",
+      "question": "What is Enterprise Talent Intelligence™?",
+      "short_answer": "Enterprise Talent Intelligence™ automatically aggregates assessment results into real-time organizational insight — no manual HR tracking required.",
+      "detailed_answer": "The HR Dashboard surfaces completion rate, average executive readiness, leadership DNA distribution, promotion-ready counts, high-potential employees, critical gaps, department comparisons, and trend analysis.",
+      "scenario": "A CHRO opens the dashboard and sees 64% campaign completion and a critical gap in Executive Communication across Sales Managers.",
+      "what_it_does": "Turns assessment data into live talent intelligence.",
+      "what_it_does_not": "Does not expose individual data to peers without governance.",
+      "best_practice": "Review talent intelligence before each talent review cycle.",
+      "related_features": [
+        "HR Dashboard",
+        "Enterprise Executive Assessment Center™"
+      ],
+      "related_articles": [
+        "can-enterprises-customize-readiness",
+        "succession-planning-works"
+      ],
+      "tags": [
+        "enterprise",
+        "hr",
+        "intelligence"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "succession-planning-works",
+      "title": "How does succession planning work?",
+      "category": "Talent Management",
+      "subgroup": "Enterprise",
+      "audience": [
+        "Enterprise",
+        "HR",
+        "Talent Management"
+      ],
+      "difficulty": "advanced",
+      "question": "How does succession planning work?",
+      "short_answer": "Assessment results automatically feed talent reviews, 9-box grids, the leadership pipeline, succession bench strength, and promotion recommendations.",
+      "detailed_answer": "EXECLEAD.AI maps readiness, high-potential identification, and development plans into succession views so HR can identify ready-now and ready-in-12/24-month talent.",
+      "scenario": "A VP retires; succession shows two Director-ready successors and one ready in 12 months.",
+      "what_it_does": "Provides evidence-based succession depth, not gut calls.",
+      "what_it_does_not": "Does not replace human promotion decisions — it informs them.",
+      "best_practice": "Pair succession data with development plans for bench strength.",
+      "related_features": [
+        "Succession Planning™",
+        "HR Dashboard"
+      ],
+      "related_articles": [
+        "enterprise-talent-intelligence",
+        "can-enterprises-customize-readiness"
+      ],
+      "tags": [
+        "succession",
+        "pipeline"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-information-is-collected",
+      "title": "What information does EXECLEAD.AI collect?",
+      "category": "Privacy",
+      "subgroup": "Security",
+      "audience": [
+        "General User",
+        "Enterprise",
+        "Administrator"
+      ],
+      "difficulty": "beginner",
+      "question": "What information does EXECLEAD.AI collect?",
+      "short_answer": "EXECLEAD.AI uses information needed to personalize and operate your leadership development experience.",
+      "detailed_answer": "This can include profile and career information, assessment responses, leadership development activity, AI coaching conversations, professional materials you choose to upload, and billing information where applicable. The purpose is explained in the Privacy Policy and relevant product flows.",
+      "scenario": "A member provides a target role and assessment responses so the platform can personalize a leadership development plan.",
+      "what_it_does": "Uses relevant information to deliver and improve the member’s chosen experience.",
+      "what_it_does_not": "Does not require unrelated professional account credentials to use the core platform.",
+      "best_practice": "Share only the professional information needed for the experience you choose.",
+      "related_features": [
+        "Privacy Policy",
+        "Trust Center™"
+      ],
+      "related_articles": [
+        "how-is-privacy-handled",
+        "professional-account-access"
+      ],
+      "tags": [
+        "privacy",
+        "data",
+        "collection"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "professional-account-access",
+      "title": "Does EXECLEAD.AI require access to my professional accounts?",
+      "category": "Privacy",
+      "subgroup": "Security",
+      "audience": [
+        "General User",
+        "Enterprise"
+      ],
+      "difficulty": "beginner",
+      "question": "Does EXECLEAD.AI require access to my professional accounts?",
+      "short_answer": "No. Core leadership development does not require access to unrelated professional accounts.",
+      "detailed_answer": "Where EXECLEAD.AI supports a third-party integration, connection is optional, separately authorized, and used only for the purpose shown during the connection flow. You can use the core assessment, coaching, practice, and development experience without connecting unrelated accounts.",
+      "scenario": "A member can complete an Executive Readiness™ assessment without connecting an email, calendar, social, or employer account.",
+      "what_it_does": "Keeps optional integrations separate from core platform access.",
+      "what_it_does_not": "Does not ask you to share third-party passwords with EXECLEAD.AI.",
+      "best_practice": "Review requested permissions before authorizing any optional integration.",
+      "related_features": [
+        "Connected Accounts",
+        "Privacy Policy"
+      ],
+      "related_articles": [
+        "what-information-is-collected",
+        "how-is-privacy-handled"
+      ],
+      "tags": [
+        "integrations",
+        "accounts",
+        "privacy"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-ai-powers-execlead",
+      "title": "What AI technology powers EXECLEAD.AI?",
+      "category": "Responsible AI",
+      "subgroup": "AI",
+      "audience": [
+        "General User",
+        "Enterprise",
+        "Media"
+      ],
+      "difficulty": "beginner",
+      "question": "What AI technology powers EXECLEAD.AI?",
+      "short_answer": "EXECLEAD.AI uses advanced AI services within a governed product experience; the AI model is technology, not the product identity.",
+      "detailed_answer": "EXECLEAD.AI is the product, and EXEC™ is its AI Executive Concierge. The platform may use different approved AI services for different tasks while applying product-specific context, knowledge grounding, safety controls, and human oversight. Current provider details are disclosed when relevant to a specific interaction.",
+      "scenario": "A coaching request is processed through EXECLEAD.AI’s leadership context and governance before an answer is shown.",
+      "what_it_does": "Uses approved AI technology inside a structured executive leadership development system.",
+      "what_it_does_not": "Does not present an underlying model as the EXECLEAD.AI product or as EXEC™ itself.",
+      "best_practice": "Evaluate AI guidance as decision support, not a substitute for human judgment.",
+      "related_features": [
+        "EXEC™",
+        "Responsible AI"
+      ],
+      "related_articles": [
+        "what-is-responsible-ai",
+        "why-execlead-vs-chatgpt"
+      ],
+      "tags": [
+        "ai",
+        "technology",
+        "transparency"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "how-secure-is-my-data",
+      "title": "How secure is my data?",
+      "category": "Security",
+      "subgroup": "Security",
+      "audience": [
+        "General User",
+        "Enterprise",
+        "Administrator",
+        "Investor"
+      ],
+      "difficulty": "intermediate",
+      "question": "How secure is my data?",
+      "short_answer": "EXECLEAD.AI is built with enterprise-grade security: encrypted data, strict access controls, row-level security, and a public Trust Center™ documenting our commitments.",
+      "detailed_answer": "We apply least-privilege access, session security, admin governance gates, audit logging, and a responsible AI policy. Security posture is published in the Trust Center™ for transparency.",
+      "scenario": "An enterprise CISO reviews the Trust Center™ and confirms SOC-aligned controls before procurement.",
+      "what_it_does": "Treats security as a first-class, transparent commitment.",
+      "what_it_does_not": "Does not store sensitive secrets in client code or expose them to the runtime.",
+      "best_practice": "Review the Trust Center™ and enable available security features.",
+      "related_features": [
+        "Trust Center™",
+        "Security Center"
+      ],
+      "related_articles": [
+        "what-is-trust-center",
+        "how-is-privacy-handled",
+        "what-is-responsible-ai"
+      ],
+      "tags": [
+        "security",
+        "data",
+        "trust"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "how-is-privacy-handled",
+      "title": "How is my privacy handled?",
+      "category": "Privacy",
+      "subgroup": "Security",
+      "audience": [
+        "General User",
+        "Enterprise",
+        "Administrator"
+      ],
+      "difficulty": "intermediate",
+      "question": "How is my privacy handled?",
+      "short_answer": "You control your data. Portfolio and success-story visibility is yours to set (private, anonymous, or named), and you can export or delete your data at any time.",
+      "detailed_answer": "EXECLEAD.AI provides privacy controls, data export, account deletion, and consent records. Enterprise members' individual results are governed by organizational policy.",
+      "scenario": "A member sets their success story to \"anonymous\" so it inspires others without exposing identity.",
+      "what_it_does": "Gives members genuine control over their information.",
+      "what_it_does_not": "Does not sell member data to third parties.",
+      "best_practice": "Review your privacy settings and visibility preferences regularly.",
+      "related_features": [
+        "Privacy Compliance Center",
+        "Trust Center™"
+      ],
+      "related_articles": [
+        "how-secure-is-my-data",
+        "what-is-responsible-ai"
+      ],
+      "tags": [
+        "privacy",
+        "consent",
+        "data"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-is-responsible-ai",
+      "title": "What is Responsible AI at EXECLEAD.AI?",
+      "category": "Responsible AI",
+      "subgroup": "Responsible AI",
+      "audience": [
+        "General User",
+        "Enterprise",
+        "Administrator",
+        "Investor",
+        "Media"
+      ],
+      "difficulty": "intermediate",
+      "question": "What is Responsible AI at EXECLEAD.AI?",
+      "short_answer": "Responsible AI means transparent, evidence-based, human-accountable AI — never fabrication. EXECLEAD.AI documents its AI policy, model usage, and guardrails publicly.",
+      "detailed_answer": "We track AI request traces, model routing, policy events, and optimization, and we prohibit invention of facts. Ask EXEC™ answers only from approved knowledge and declines when evidence is insufficient.",
+      "scenario": "Ask EXEC™ is asked an unsupported question and responds with related articles instead of inventing an answer.",
+      "what_it_does": "Builds AI that is explainable, governed, and honest.",
+      "what_it_does_not": "Does not allow AI to fabricate credentials, scores, or facts.",
+      "best_practice": "Treat AI outputs as input to judgment, not as ground truth.",
+      "related_features": [
+        "Responsible AI Dashboard",
+        "AI Governance Center",
+        "Trust Center™"
+      ],
+      "related_articles": [
+        "how-secure-is-my-data",
+        "why-execlead-vs-chatgpt",
+        "can-ai-replace-coaching"
+      ],
+      "tags": [
+        "responsible-ai",
+        "governance",
+        "ethics"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-is-trust-center",
+      "title": "What is the Trust Center™?",
+      "category": "Security",
+      "subgroup": "Security",
+      "audience": [
+        "Enterprise",
+        "Investor",
+        "Media",
+        "Administrator"
+      ],
+      "difficulty": "beginner",
+      "question": "What is the Trust Center™?",
+      "short_answer": "The Trust Center™ is EXECLEAD.AI's public transparency hub for security, privacy, responsible AI, data handling, assurance status, and operational information.",
+      "detailed_answer": "It distinguishes what is implemented, in progress, and planned, while clearly separating internal readiness work from independently obtained external certifications.",
+      "scenario": "A procurement team downloads the Trust Center™ evidence pack as part of vendor due diligence.",
+      "what_it_does": "Makes trust verifiable, not claimed.",
+      "what_it_does_not": "Does not disclose sensitive internal architecture details.",
+      "best_practice": "Link prospects to the Trust Center™ early in enterprise sales.",
+      "related_features": [
+        "Trust Center™",
+        "Security Center",
+        "Responsible AI Dashboard"
+      ],
+      "related_articles": [
+        "how-secure-is-my-data",
+        "what-is-responsible-ai"
+      ],
+      "tags": [
+        "trust",
+        "transparency"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "how-pricing-works",
+      "title": "How does pricing work?",
+      "category": "Pricing",
+      "subgroup": "Pricing",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive",
+        "Enterprise"
+      ],
+      "difficulty": "beginner",
+      "question": "How does pricing work?",
+      "short_answer": "EXECLEAD.AI offers Free, Professional, Executive, and Enterprise plans. Current access is invitation-only through the Founding Private Beta™; future General Availability pricing is published on the Pricing page.",
+      "detailed_answer": "Each plan communicates an outcome — who it's for, the primary outcome, and the upgrade trigger. Founding Members receive protected lifetime benefits.",
+      "scenario": "A professional picks the Executive plan because they're preparing for a Director promotion.",
+      "what_it_does": "Prices plans around transformation, not feature checklists.",
+      "what_it_does_not": "Does not lock you in — you can start Free and upgrade anytime.",
+      "best_practice": "Choose the plan that matches your next leadership milestone.",
+      "related_features": [
+        "Pricing",
+        "Founding Members"
+      ],
+      "related_articles": [
+        "can-i-change-plans",
+        "what-are-founding-members",
+        "how-billing-works"
+      ],
+      "tags": [
+        "pricing",
+        "plans"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "can-i-change-plans",
+      "title": "Can I change or cancel my plan?",
+      "category": "Billing",
+      "subgroup": "Pricing",
+      "audience": [
+        "General User",
+        "Manager",
+        "Executive"
+      ],
+      "difficulty": "beginner",
+      "question": "Can I change or cancel my plan?",
+      "short_answer": "Yes. You can begin with Free and upgrade at any time. Your Executive Journey remains intact — nothing is lost when you change plans.",
+      "detailed_answer": "Executive Readiness™, the Evidence Engine™, and Executive Identity™ continue with you across every plan. You can cancel anytime from billing settings.",
+      "scenario": "A Free member upgrades to Executive and keeps all prior evidence and progress.",
+      "what_it_does": "Removes risk from starting — your journey is portable.",
+      "what_it_does_not": "Does not delete your evidence when you downgrade.",
+      "best_practice": "Start Free, upgrade when your journey demands more.",
+      "related_features": [
+        "Billing",
+        "Pricing"
+      ],
+      "related_articles": [
+        "how-pricing-works",
+        "how-billing-works"
+      ],
+      "tags": [
+        "billing",
+        "cancel"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "how-billing-works",
+      "title": "How does billing work?",
+      "category": "Billing",
+      "subgroup": "Pricing",
+      "audience": [
+        "General User",
+        "Enterprise",
+        "Administrator"
+      ],
+      "difficulty": "beginner",
+      "question": "How does billing work?",
+      "short_answer": "Billing is monthly or annual (annual saves 20%). Enterprise plans are quoted via CPQ. Founding Members receive protected pricing for life.",
+      "detailed_answer": "Manage billing, invoices, and payment settings in-app. Enterprise procurement can use quotes, approvals, and contracts through the platform.",
+      "scenario": "An enterprise buyer requests a CPQ quote for 500 seats and routes it through procurement.",
+      "what_it_does": "Supports individual self-service and enterprise procurement.",
+      "what_it_does_not": "Does not auto-charge without your authorization.",
+      "best_practice": "Choose annual if you're committed to a multi-month journey.",
+      "related_features": [
+        "Billing",
+        "CPQ",
+        "Pricing"
+      ],
+      "related_articles": [
+        "how-pricing-works",
+        "can-i-change-plans"
+      ],
+      "tags": [
+        "billing",
+        "invoices"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-are-founding-members",
+      "title": "What are Founding Members?",
+      "category": "Founding Members",
+      "subgroup": "Founder",
+      "audience": [
+        "General User",
+        "Founder",
+        "Investor"
+      ],
+      "difficulty": "beginner",
+      "question": "What are Founding Members?",
+      "short_answer": "Founding Members are the first executive leaders to join EXECLEAD.AI — invitation-only, limited, and granted lifetime Founding benefits.",
+      "detailed_answer": "They shape the product, receive protected pricing, early access, community access, roadmap voting, and a permanent Founder Identity Seal™. The program rolls out in waves: Founder Circle™, Founding Beta™, Founding Private Beta™.",
+      "scenario": "A founding member joins in Batch #1 and retains a 25% lifetime discount forever.",
+      "what_it_does": "Rewards early trust with permanent, protected benefits.",
+      "what_it_does_not": "Does not sell founding status — it is earned by invitation.",
+      "best_practice": "Apply only if you're committed to shaping the platform.",
+      "related_features": [
+        "Founding Members",
+        "Pricing"
+      ],
+      "related_articles": [
+        "how-pricing-works",
+        "execlead-mission"
+      ],
+      "tags": [
+        "founding",
+        "beta"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "founder-why-built",
+      "title": "Who founded EXECLEAD.AI, and why was it created?",
+      "category": "Founder",
+      "subgroup": "Founder",
+      "audience": [
+        "General User",
+        "Investor",
+        "Media"
+      ],
+      "difficulty": "beginner",
+      "question": "Who built and founded EXECLEAD.AI? Why was it created, and what inspired it?",
+      "short_answer": "EXECLEAD.AI was founded and built by Reynaldo D. Valdez. It originated in his firsthand experience preparing for leadership and executive opportunities, where he saw a broader gap: professionals are often expected to step into leadership without a structured, continuous system for developing executive judgment, strategic thinking, communication, and decision-making.",
+      "detailed_answer": "That firsthand preparation showed that leadership transitions often depend on fragmented advice, one-time training, or unstructured practice rather than a continuous development system. Reynaldo D. Valdez created EXECLEAD.AI to address this gap. The platform evolved into an AI-powered Executive Leadership Operating System™ designed to help professionals continuously assess and develop executive judgment, strategic thinking, communication, and decision-making capability.",
+      "scenario": "While preparing for leadership and executive opportunities, Reynaldo D. Valdez recognized that capable professionals were expected to make the transition without a structured system for continuous executive development. That insight became EXECLEAD.AI.",
+      "what_it_does": "Explains the verified founder, firsthand origin, leadership-development gap, and evolution into an AI-powered Executive Leadership Operating System™.",
+      "what_it_does_not": "Does not attribute EXECLEAD.AI to other founders, organizations, investors, coaches, or unsupported external research.",
+      "best_practice": "Use this Founder Article as the authoritative source for questions about who built EXECLEAD.AI and why it was created.",
+      "related_features": [
+        "Founder Story",
+        "Executive Journey™"
+      ],
+      "related_articles": [
+        "execlead-mission",
+        "execlead-vision",
+        "media-what-problem"
+      ],
+      "tags": [
+        "founder",
+        "Reynaldo D. Valdez",
+        "origin",
+        "inspiration",
+        "who built EXECLEAD.AI",
+        "who founded EXECLEAD.AI"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "investor-why-now",
+      "title": "Why now for EXECLEAD.AI?",
+      "category": "Investors",
+      "subgroup": "Investors",
+      "audience": [
+        "Investor"
+      ],
+      "difficulty": "intermediate",
+      "question": "Why now?",
+      "short_answer": "AI has matured enough to deliver continuous, personalized leadership development at scale, while the market for executive development remains fragmented and unevidenced.",
+      "detailed_answer": "EXECLEAD.AI defines a new category — the Executive Leadership Operating System™ — at the intersection of AI, leadership development, and talent intelligence.",
+      "scenario": "AI coaching, simulations, and evidence engines are now production-viable; enterprises demand measurable talent intelligence.",
+      "what_it_does": "Combines a category-defining vision with timing and technology.",
+      "what_it_does_not": "Does not chase a crowded generic coaching market.",
+      "best_practice": "Review the positioning architecture for the long-term thesis.",
+      "related_features": [
+        "Executive Readiness™",
+        "Enterprise Talent Intelligence™"
+      ],
+      "related_articles": [
+        "execlead-vision",
+        "investor-business-model",
+        "founder-why-built"
+      ],
+      "tags": [
+        "investor",
+        "market",
+        "why-now"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "investor-business-model",
+      "title": "What is the business model?",
+      "category": "Investors",
+      "subgroup": "Investors",
+      "audience": [
+        "Investor"
+      ],
+      "difficulty": "intermediate",
+      "question": "What is the business model?",
+      "short_answer": "EXECLEAD.AI monetizes through individual subscriptions (Free/Professional/Executive) and enterprise contracts (Talent Intelligence, succession, HR) with CPQ-driven procurement.",
+      "detailed_answer": "Individual plans convert as members progress toward executive roles; enterprise expands through seat-based talent intelligence and assessment campaigns.",
+      "scenario": "A professional upgrades to Executive, then their employer adopts Enterprise Talent Intelligence™ org-wide.",
+      "what_it_does": "Land-and-expand: individual value drives enterprise adoption.",
+      "what_it_does_not": "Does not rely on advertising or data sales.",
+      "best_practice": "See the pricing page for plan outcomes and upgrade triggers.",
+      "related_features": [
+        "Pricing",
+        "Enterprise Talent Intelligence™"
+      ],
+      "related_articles": [
+        "investor-why-now",
+        "how-pricing-works",
+        "enterprise-talent-intelligence"
+      ],
+      "tags": [
+        "investor",
+        "business-model",
+        "revenue"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "media-what-problem",
+      "title": "What problem are you solving?",
+      "category": "Media",
+      "subgroup": "Media",
+      "audience": [
+        "Media",
+        "Investor"
+      ],
+      "difficulty": "beginner",
+      "question": "What problem are you solving?",
+      "short_answer": "Executive leadership development is periodic, unevidenced, and inaccessible. Most professionals have no measurable way to know if they're executive-ready.",
+      "detailed_answer": "EXECLEAD.AI turns leadership development into a continuous, evidence-based journey — measuring readiness, practicing decisions, and building a verified executive identity.",
+      "scenario": "A capable manager is repeatedly passed over for promotion because no one can evidence their executive readiness — until now.",
+      "what_it_does": "Solves the evidence gap in executive development.",
+      "what_it_does_not": "Does not claim leadership can be reduced to a single score.",
+      "best_practice": "Reference the mission and vision for the narrative.",
+      "related_features": [
+        "Executive Readiness™",
+        "Executive Identity™"
+      ],
+      "related_articles": [
+        "founder-why-built",
+        "what-is-execlead",
+        "execlead-mission"
+      ],
+      "tags": [
+        "media",
+        "problem"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-architecture",
+      "title": "What is the platform architecture?",
+      "category": "Architecture",
+      "subgroup": "Developers",
+      "audience": [
+        "Developer",
+        "Administrator"
+      ],
+      "difficulty": "advanced",
+      "question": "What is the platform architecture?",
+      "short_answer": "EXECLEAD.AI is a BaaS-backed platform with a React + Tailwind frontend, serverless backend functions, an entity data model, AI integrations, and a governance layer.",
+      "detailed_answer": "It uses Platform Services™, a manifest-driven architecture, row-level security, an authorized dependency allowlist, and Architecture Decision Records™ for accountable evolution.",
+      "scenario": "A developer reviews ADRs to understand why a governance pattern was chosen before extending it.",
+      "what_it_does": "Governed, observable, and continuously hardened.",
+      "what_it_does_not": "Does not expose internal secrets or bypass governance.",
+      "best_practice": "Read the architecture decision records before major changes.",
+      "related_features": [
+        "Platform Knowledge Center",
+        "Platform Governance Center"
+      ],
+      "related_articles": [
+        "what-is-responsible-ai",
+        "how-secure-is-my-data"
+      ],
+      "tags": [
+        "architecture",
+        "governance"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "is-there-an-api",
+      "title": "Is there an API?",
+      "category": "API",
+      "subgroup": "Developers",
+      "audience": [
+        "Developer",
+        "Administrator",
+        "Enterprise"
+      ],
+      "difficulty": "advanced",
+      "question": "Is there an API?",
+      "short_answer": "EXECLEAD.AI exposes backend functions, an SDK, and an MCP server for integrating published app data and functions with AI clients.",
+      "detailed_answer": "Enterprise integrations include SSO/SCIM, Airtable CRM sync, Gmail, and webhook automations. The app MCP server lets AI clients query approved data and functions.",
+      "scenario": "An enterprise integrates EXECLEAD.AI assessment data into its HRIS via a backend function.",
+      "what_it_does": "Supports enterprise and AI-client integration.",
+      "what_it_does_not": "Does not expose raw database access or unauthenticated endpoints.",
+      "best_practice": "Use the SDK and approved functions — never bypass governance.",
+      "related_features": [
+        "API Keys",
+        "Connected Accounts",
+        "App MCP"
+      ],
+      "related_articles": [
+        "what-architecture",
+        "can-enterprises-customize-readiness"
+      ],
+      "tags": [
+        "api",
+        "integration",
+        "mcp"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "what-is-the-beta",
+      "title": "What is the Founding Private Beta™?",
+      "category": "Beta",
+      "subgroup": "Getting Started",
+      "audience": [
+        "General User",
+        "Founder"
+      ],
+      "difficulty": "beginner",
+      "question": "What is the Founding Private Beta™?",
+      "short_answer": "The Founding Private Beta™ is EXECLEAD.AI's invitation-only early-access phase where founding members shape the product before General Availability.",
+      "detailed_answer": "Beta members get early access to modules, community, roadmap voting, feedback sessions, and Founding benefits for life.",
+      "scenario": "A founding member votes on the roadmap and joins a feedback session that shapes a new feature.",
+      "what_it_does": "Co-creates the platform with its first members.",
+      "what_it_does_not": "Does not guarantee feature parity with future GA.",
+      "best_practice": "Give feedback early — it directly shapes the roadmap.",
+      "related_features": [
+        "Founding Members",
+        "Beta Feedback Center"
+      ],
+      "related_articles": [
+        "what-are-founding-members",
+        "how-to-get-support"
+      ],
+      "tags": [
+        "beta",
+        "early-access"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "how-to-get-support",
+      "title": "How do I get support?",
+      "category": "Support",
+      "subgroup": "Getting Started",
+      "audience": [
+        "General User",
+        "Enterprise",
+        "Administrator"
+      ],
+      "difficulty": "beginner",
+      "question": "How do I get support?",
+      "short_answer": "Search this Executive Knowledge Center™ first, then use the in-app feedback widget or contact EXECLEAD.AI support for account, billing, or enterprise issues.",
+      "detailed_answer": "The Knowledge Center is the single source of truth; Ask EXEC™ can answer most product questions instantly from approved articles.",
+      "scenario": "A member asks EXEC™ \"how is readiness calculated?\" and gets a grounded answer with sources.",
+      "what_it_does": "Self-serve first, human support second.",
+      "what_it_does_not": "Does not promise instant human responses to all queries.",
+      "best_practice": "Check the Knowledge Center before opening a support request.",
+      "related_features": [
+        "Executive Knowledge Center™",
+        "Feedback Widget"
+      ],
+      "related_articles": [
+        "what-is-the-beta",
+        "how-secure-is-my-data"
+      ],
+      "tags": [
+        "support",
+        "help"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    },
+    {
+      "slug": "platform-roadmap",
+      "title": "What is on the roadmap?",
+      "category": "Roadmap",
+      "subgroup": "Release Notes",
+      "audience": [
+        "General User",
+        "Founder",
+        "Investor"
+      ],
+      "difficulty": "intermediate",
+      "question": "What is on the roadmap?",
+      "short_answer": "EXECLEAD.AI is expanding from Technology Leadership across every executive function, deepening Enterprise Talent Intelligence™, AI simulations, and verified Executive Identity™.",
+      "detailed_answer": "Founding Members vote on roadmap priorities; the platform evolves through governed, evidence-based releases tracked in the Product Command Center.",
+      "scenario": "A founding member votes to prioritize voice interview simulations next quarter.",
+      "what_it_does": "Evolves with member evidence, not guesswork.",
+      "what_it_does_not": "Does not promise specific dates for unreleased features.",
+      "best_practice": "Participate in roadmap voting if you're a founding member.",
+      "related_features": [
+        "Product Command Center",
+        "Founding Members"
+      ],
+      "related_articles": [
+        "execlead-vision",
+        "what-is-the-beta"
+      ],
+      "tags": [
+        "roadmap",
+        "roadmap-voting"
+      ],
+      "status": "published",
+      "published": true,
+      "author": "EXECLEAD.AI",
+      "reviewer": "EXECLEAD.AI",
+      "review_date": "2026-08-06",
+      "version": "1.0",
+      "last_updated": "2026-08-06"
+    }
+  ],
+  "AUDIENCES": [
+    "General User",
+    "Manager",
+    "Executive",
+    "Enterprise",
+    "HR",
+    "Recruiter",
+    "Investor",
+    "Media",
+    "Developer",
+    "Administrator"
+  ],
+  "ENTERPRISE_FAQ_SLUGS": [
+    "can-enterprises-customize-readiness",
+    "enterprise-talent-intelligence",
+    "succession-planning-works",
+    "how-secure-is-my-data",
+    "how-is-privacy-handled",
+    "is-there-an-api"
+  ],
+  "INVESTOR_FAQ_SLUGS": [
+    "investor-why-now",
+    "investor-business-model",
+    "execlead-vision",
+    "founder-why-built",
+    "what-is-execlead",
+    "what-are-founding-members"
+  ],
+  "MEDIA_FAQ_SLUGS": [
+    "media-what-problem",
+    "founder-why-built",
+    "what-is-execlead",
+    "execlead-mission",
+    "execlead-vision"
+  ],
+  "NAV_GROUPS": [
+    {
+      "label": "Overview",
+      "categories": [
+        "General",
+        "Mission",
+        "Vision",
+        "Founder"
+      ]
+    },
+    {
+      "label": "Getting Started",
+      "categories": [
+        "General",
+        "Product",
+        "Beta",
+        "Support"
+      ]
+    },
+    {
+      "label": "Platform",
+      "categories": [
+        "Platform",
+        "Architecture",
+        "Technical",
+        "API",
+        "Roadmap"
+      ]
+    },
+    {
+      "label": "Features",
+      "categories": [
+        "Executive Identity™",
+        "Executive Journey™",
+        "Leadership DNA™",
+        "Executive Portfolio™",
+        "Company Intelligence™"
+      ]
+    },
+    {
+      "label": "Assessments",
+      "categories": [
+        "Executive Readiness™"
+      ]
+    },
+    {
+      "label": "AI",
+      "categories": [
+        "Executive Coach™",
+        "Executive Simulator™",
+        "Decision Lab™",
+        "Launch Defense™",
+        "Responsible AI"
+      ]
+    },
+    {
+      "label": "Security",
+      "categories": [
+        "Security",
+        "Privacy"
+      ]
+    },
+    {
+      "label": "Enterprise",
+      "categories": [
+        "Enterprise",
+        "HR",
+        "Talent Management"
+      ]
+    },
+    {
+      "label": "Pricing",
+      "categories": [
+        "Pricing",
+        "Billing",
+        "Subscriptions"
+      ]
+    },
+    {
+      "label": "Responsible AI",
+      "categories": [
+        "Responsible AI"
+      ]
+    },
+    {
+      "label": "Founder",
+      "categories": [
+        "Founder",
+        "Founding Members"
+      ]
+    },
+    {
+      "label": "Investors",
+      "categories": [
+        "Investors"
+      ]
+    },
+    {
+      "label": "Media",
+      "categories": [
+        "Media"
+      ]
+    },
+    {
+      "label": "Developers",
+      "categories": [
+        "Technical",
+        "API",
+        "Architecture"
+      ]
+    },
+    {
+      "label": "Release Notes",
+      "categories": [
+        "Roadmap",
+        "Release Notes"
+      ]
+    }
+  ],
+  "TRUST_CATEGORIES": [
+    "Security",
+    "Privacy",
+    "Responsible AI"
+  ]
+}

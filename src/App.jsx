@@ -372,6 +372,8 @@ const AuthenticatedApp = () => {
     );
   }
 
+  // App-level access restrictions apply globally. A rejected session is handled
+  // by ProtectedRoute, so public pages can still render as signed out.
   if (!isPublicAuthPath && authError) {
     if (authError.type === 'user_not_registered') {
       return <UserNotRegisteredError />;

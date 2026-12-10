@@ -1,5 +1,6 @@
 import React, { createContext, useContext, useState, useEffect, useRef, useCallback } from "react";
 import { base44 } from "@/api/base44Client";
+import { useAuth } from "@/lib/AuthContext";
 import { runGuardianScan, rollbackActivity, approveActivity, dismissActivity } from "@/lib/guardianEngine";
 import { runGuardianValidation } from "@/lib/guardianValidationEngine";
 import { dispatch as platformDispatch } from "@/lib/platformEventBus";
@@ -15,7 +16,7 @@ function loadConfig() {
 }
 
 export function GuardianProvider({ children }) {
-  const [user, setUser] = useState(null);
+  const { user } = useAuth();
   const [config, setConfig] = useState({
     intervalMin: DEFAULT_INTERVAL_MIN,
     autoResolve: true,
@@ -31,10 +32,6 @@ export function GuardianProvider({ children }) {
   const intervalRef = useRef(null);
 
   const isAdmin = user?.role === "admin";
-
-  useEffect(() => {
-    base44.auth.me().then(setUser).catch(() => {});
-  }, []);
 
   const saveConfig = useCallback((next) => {
     setConfig(next);

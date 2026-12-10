@@ -23,25 +23,29 @@ export const AuthProvider = ({ children }) => {
       setIsLoadingPublicSettings(true);
       setAuthError(null);
       
-      // First, check app public settings (with token if available)
-      // This will tell us if auth is required, user not registered, etc.
-      const appClient = createAxiosClient({
+      const readPublicSettings = (token) => createAxiosClient({
         baseURL: `/api/apps/public`,
-        headers: {
-          'X-App-Id': appParams.appId
-        },
-        token: appParams.token, // Include token if available
-        interceptResponses: true
-      });
-      
+        headers: { 'X-App-Id': appParams.appId },
+        token,
+        interceptResponses: true,
+      }).get(`/prod/public-settings/by-id/${appParams.appId}`);
+
       try {
-        const publicSettings = await appClient.get(`/prod/public-settings/by-id/${appParams.appId}`);
+        let token = appParams.token;
+        const publicSettings = await readPublicSettings(token).catch((error) => {
+          const status = error.status ?? error.response?.status;
+          const reason = error.data?.extra_data?.reason;
+          if (!token || !(status === 401 || (status === 403 && reason === 'auth_required'))) throw error;
+          // Let the server decide whether this app is accessible anonymously.
+          token = null;
+          return readPublicSettings(null);
+        });
         setAppPublicSettings(publicSettings);
-        
-        // If we got the app public settings successfully, check if user is authenticated
-        if (appParams.token) {
+
+        if (token) {
           await checkUserAuth();
         } else {
+          setUser(null);
           setIsLoadingAuth(false);
           setIsAuthenticated(false);
           setAuthChecked(true);
@@ -51,9 +55,10 @@ export const AuthProvider = ({ children }) => {
         console.error('App state check failed:', appError);
         
         // Handle app-level errors
-        if (appError.status === 403 && appError.data?.extra_data?.reason) {
-          const reason = appError.data.extra_data.reason;
-          if (reason === 'auth_required') {
+        const status = appError.status ?? appError.response?.status;
+        const reason = appError.data?.extra_data?.reason;
+        if (status === 401 || (status === 403 && reason)) {
+          if (status === 401 || reason === 'auth_required') {
             setAuthError({
               type: 'auth_required',
               message: 'Authentication required'
@@ -99,17 +104,17 @@ export const AuthProvider = ({ children }) => {
       setIsLoadingAuth(false);
       setAuthChecked(true);
     } catch (error) {
-      console.error('User auth check failed:', error);
-      setIsLoadingAuth(false);
+      setUser(null);
       setIsAuthenticated(false);
+      setIsLoadingAuth(false);
       setAuthChecked(true);
-      
-      // If user auth fails, it might be an expired token
-      if (error.status === 401 || error.status === 403) {
-        setAuthError({
-          type: 'auth_required',
-          message: 'Authentication required'
-        });
+
+      const status = error.status ?? error.response?.status;
+      if (status === 401 || status === 403) {
+        // A rejected session is not an app-wide login requirement.
+        setAuthError({ type: 'session_rejected', message: 'Session no longer valid' });
+      } else {
+        console.error('User auth check failed:', error);
       }
     }
   };

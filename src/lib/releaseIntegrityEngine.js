@@ -87,7 +87,7 @@ export async function runAllGates() {
   const result = response.data;
   if (!result) throw new Error('Backend validation returned no data');
 
-  // Supplement Gate 4 with frontend security header checks (DOM-only, can't run in backend)
+  // Supplement Gate 4 with document meta checks, not HTTP response header verification.
   const frontendSecurityChecks = runFrontendSecurityChecks();
   const gate4 = result.gates.find(g => g.gate === 4);
   if (gate4) {
@@ -132,20 +132,20 @@ export async function runAllGates() {
 // FRONTEND SECURITY CHECKS (DOM-only — supplementary to backend Gate 4)
 // ═══════════════════════════════════════════════════════════
 
-const SECURITY_HEADER_CHECKS = [
-  { id: 'csp', label: 'Content-Security-Policy header', check: () => !!document.querySelector('meta[http-equiv="Content-Security-Policy"]')?.getAttribute('content') },
-  { id: 'hsts', label: 'Strict-Transport-Security header', check: () => {
+const SECURITY_META_CHECKS = [
+  { id: 'csp', label: 'Content-Security-Policy meta tag present (HTTP header not checked)', check: () => !!document.querySelector('meta[http-equiv="Content-Security-Policy"]')?.getAttribute('content') },
+  { id: 'hsts', label: 'Strict-Transport-Security meta tag present', check: () => {
     const v = document.querySelector('meta[http-equiv="Strict-Transport-Security"]')?.getAttribute('content') || '';
     return v.includes('max-age');
   }},
-  { id: 'xfo', label: 'X-Frame-Options: DENY', check: () => document.querySelector('meta[http-equiv="X-Frame-Options"]')?.getAttribute('content') === 'DENY' },
-  { id: 'nosniff', label: 'X-Content-Type-Options: nosniff', check: () => document.querySelector('meta[http-equiv="X-Content-Type-Options"]')?.getAttribute('content') === 'nosniff' },
-  { id: 'referrer', label: 'Referrer-Policy set', check: () => !!document.querySelector('meta[name="referrer-policy"]')?.getAttribute('content') },
-  { id: 'permissions', label: 'Permissions-Policy set', check: () => !!document.querySelector('meta[http-equiv="Permissions-Policy"]')?.getAttribute('content') },
+  { id: 'xfo', label: 'X-Frame-Options meta value: DENY', check: () => document.querySelector('meta[http-equiv="X-Frame-Options"]')?.getAttribute('content') === 'DENY' },
+  { id: 'nosniff', label: 'X-Content-Type-Options meta value: nosniff', check: () => document.querySelector('meta[http-equiv="X-Content-Type-Options"]')?.getAttribute('content') === 'nosniff' },
+  { id: 'referrer', label: 'Referrer policy meta tag present', check: () => !!document.querySelector('meta[name="referrer-policy"]')?.getAttribute('content') },
+  { id: 'permissions', label: 'Permissions-Policy meta tag present', check: () => !!document.querySelector('meta[http-equiv="Permissions-Policy"]')?.getAttribute('content') },
 ];
 
 function runFrontendSecurityChecks() {
-  return SECURITY_HEADER_CHECKS.map(c => ({
+  return SECURITY_META_CHECKS.map(c => ({
     label: c.label,
     passed: c.check(),
     status: c.check() ? 'ok' : 'fail',

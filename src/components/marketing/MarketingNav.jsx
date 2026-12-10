@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { base44 } from "@/api/base44Client";
+import { useAuth } from "@/lib/AuthContext";
 import Logo from "@/components/layout/Logo";
 import { prefetchRoute } from "@/lib/routePrefetch";
 import { buildSignInUrl } from "@/lib/sessionRestore";
@@ -24,12 +25,10 @@ function trackNav(label) {
 
 export default function MarketingNav() {
   const location = useLocation();
-  const [authed, setAuthed] = useState(false);
+  const { isAuthenticated: authed } = useAuth();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const mode = getCurrentPlatformMode();
-
-  useEffect(() => { base44.auth.isAuthenticated().then(setAuthed).catch(() => {}); }, []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);

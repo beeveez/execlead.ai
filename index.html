@@ -65,8 +65,9 @@
     <meta name="twitter:description" content="EXECLEAD.AI is an Executive Leadership Operating System™ helping organizations develop executive readiness, judgment, and strategic leadership." />
     <meta name="twitter:image" content="https://media.base44.com/images/public/6a4a2bd8dcadcf2160c0a05d/c8da542d1_image.png?v=3.0" />
 
-    <!-- Security Headers — Production CSP (no unsafe-eval, no strict-dynamic) -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https: blob:; font-src 'self' data:; connect-src 'self' https: wss:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none';" />
+    <!-- Document meta CSP. HTTP iframe protection is configured separately. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https: blob:; font-src 'self' data:; connect-src 'self' https: wss:; base-uri 'self'; form-action 'self'; object-src 'none';" />
+    <link rel="stylesheet" href="/fonts/google-fonts.css" />
     <meta http-equiv="Strict-Transport-Security" content="max-age=31536000; includeSubDomains; preload" />
     <meta http-equiv="X-Frame-Options" content="DENY" />
     <meta http-equiv="X-Content-Type-Options" content="nosniff" />

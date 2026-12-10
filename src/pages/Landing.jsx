@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { base44 } from '@/api/base44Client';
+import React, { useEffect } from 'react';
+import { useAuth } from '@/lib/AuthContext';
 import { captureReferralAttribution } from '@/lib/referralEngine';
 import NewHero from '@/components/landing/v3/NewHero';
 import PrivateBetaCountdown from '@/components/landing/PrivateBetaCountdown';
@@ -24,9 +24,7 @@ import FinalConversion from '@/components/landing/v3/FinalConversion';
  * No page directory, no internal indexes.
  */
 export default function Landing() {
-  const [authed, setAuthed] = useState(false);
-
-  useEffect(() => { (async () => { try { setAuthed(await base44.auth.isAuthenticated()); } catch (e) {} })(); }, []);
+  const { isAuthenticated: authed } = useAuth();
   useEffect(() => { captureReferralAttribution(); }, []);
 
   return (
